@@ -77,6 +77,19 @@ Typical project stages include:
 
   **Tech Stack:** Integration of Python, SQL, Excel, Power BI, and machine learning tools, depending on project requirements.
 
+- **[Kenyan Supermarket Data Analytics & Business Intelligence Portfolio](./Full%20Stack%20Data%20Analytics%20Projects/)**
+A practical portfolio initiative focused on applying data analytics and business intelligence techniques to supermarket operations in Kenya.
+
+**Business focus areas:**
+- Sales performance and profitability analysis.
+- Inventory management and stock replenishment.
+- Customer purchasing behaviour and basket analysis.
+- Product demand forecasting.
+- Management performance dashboards.
+
+**Technology Stack:** Python, PostgreSQL, Microsoft Excel, Power BI, and Scikit-learn.
+
+*This is an independent portfolio initiative using simulated or authorised datasets. It does not represent commissioned work or internal findings from any supermarket.*
 ---
 
 ## 🏗️ Standardised Repository Architecture
