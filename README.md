@@ -16,25 +16,25 @@ Welcome to my data science and analytics showcase. This repository is a centrali
 ## 📂 Project Showcase Directory
 
 ### 📈 Excel-Based Projects
-* **[Excel Analytics Showcase](./Excel-Based%20Projects)** *(In Progress)*
+* **[Excel Analytics Showcase](./Excel-Based%20Projects)** 
   * **Tech Stack:** Power Query, Data Modeling, Pivot Charts, Slicers.
 
 ### 📊 Power BI-Based Projects
-* **[Business Intelligence Showcase](./Power%20BI-Based%20Projects)** *(In Progress)*
+* **[Business Intelligence Showcase](./Power%20BI-Based%20Projects)** 
   * **Tech Stack:** DAX Formulas, Power BI Desktop, Star Schema Modeling.
 
 
 ### 🗄️ SQL-Based Projects
-* **[SQL Database Showcase](./SQL-Based%20Projects)** *(In Progress)*
+* **[SQL Database Showcase](./SQL-Based%20Projects)** 
   * **Tech Stack:** PostgreSQL, Joins, Window Functions, CTEs,Stored Procedures, Group By Aggregations.
 
 
 ### 🐍 Python-Based Projects
-* **[Data Science & Machine Learning Hub](./Python-Based%20Projects)** *(Work In Progress)*
+* **[Data Science & Machine Learning Hub](./Python-Based%20Projects)** 
   * **Tech Stack:** Python, Jupyter Notebook, VS Code, pandas,Numpy,Matplolib, scikit-learn.
 
 ### 🚀 Full Stack Data Analytics Projects
-* **[End-to-End Analytics Solutions](./Full%20Stack%20Data%20Analytics%20Projects)** *(Work In Progress)*
+* **[End-to-End Analytics Solutions](./Full%20Stack%20Data%20Analytics%20Projects)** 
   * **Tech Stack:** Full Pipeline Integration.
 
 ---
