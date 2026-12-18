@@ -1,6 +1,6 @@
 # 📊 Hi, I'm Ruto | Data Science and Analytics Portfolio
 
-**Aspiring Data Analyst | Aspiring Data Scientist**
+**Data Analyst | Data Science Enthusiast | Statistics Graduate**
 
 Welcome to my Data Science and Analytics Portfolio!
 
