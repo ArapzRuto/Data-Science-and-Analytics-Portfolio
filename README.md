@@ -1,4 +1,4 @@
-# 📊 Hi, I'm Ruto | Data Science and Analytics Portfolio
+#  Hi, I'm Ruto | Data Science and Analytics Portfolio
 
 **Data Analyst | Data Science Enthusiast | Statistics Graduate**
 
@@ -23,11 +23,11 @@ This repository showcases my practical learning journey through projects involvi
 
 ---
 
-## 📂 Project Portfolio
+##  Project Portfolio
 
 My projects are organised according to the tools and technologies used.
 
-### 📈 1. Excel-Based Projects
+###  1. Excel-Based Projects
 
 Practical projects involving spreadsheet analysis, data cleaning, data transformation, Pivot Tables, and interactive dashboards.
 
@@ -35,7 +35,7 @@ Practical projects involving spreadsheet analysis, data cleaning, data transform
 
   **Tool Stack:** Microsoft Excel, Power Query, Pivot Tables, Pivot Charts, Slicers, and Data Modelling.
 
-### 📊 2. Power BI-Based Projects
+###  2. Power BI-Based Projects
 
 Business intelligence projects focused on transforming data into interactive dashboards and meaningful business insights.
 
@@ -43,7 +43,7 @@ Business intelligence projects focused on transforming data into interactive das
 
   **Tool Stack:** Power BI Desktop, DAX, Power Query, Data Modelling, and Star Schema.
 
-### 🗄️ 3. SQL-Based Projects
+###  3. SQL-Based Projects
 
 Database analysis projects involving data retrieval, filtering, aggregation, joins, and business-focused SQL queries.
 
@@ -59,7 +59,7 @@ Python projects covering data preparation, exploratory data analysis, visualisat
 
   **Tool Stack:** Python, Jupyter Notebook, VS Code, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
 
-### 🚀 5. End-to-End Data Analytics Projects
+###  5. End-to-End Data Analytics Projects
 
 Projects combining multiple tools and analytical techniques to address business problems through complete data analytics and data science workflows.
 
@@ -95,7 +95,7 @@ A practical portfolio initiative focused on applying data analytics and business
 *This is an independent portfolio initiative using simulated or authorised datasets. It does not represent commissioned work or internal findings from any supermarket.*
 ---
 
-## 🏗️ Standardised Repository Architecture
+##  Standardised Repository Architecture
 
 I aim to maintain a consistent and organised structure across my projects to improve readability, reproducibility, documentation, and project maintenance.
 
@@ -157,7 +157,7 @@ Data-Science-and-Analytics-Portfolio/
 
 ---
 
-## 🎯 Continuous Learning and Development
+##  Continuous Learning and Development
 
 I am continuously developing my practical knowledge in:
 
@@ -171,7 +171,7 @@ I am continuously developing my practical knowledge in:
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I welcome opportunities to learn, collaborate, contribute to data projects, and grow professionally.
 
