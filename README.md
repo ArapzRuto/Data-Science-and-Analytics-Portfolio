@@ -51,7 +51,7 @@ Database analysis projects involving data retrieval, filtering, aggregation, joi
 
   **Tool Stack:** PostgreSQL, SQL Joins, Window Functions, Common Table Expressions (CTEs), and Aggregations.
 
-### 🐍 4. Python-Based Projects
+###  4. Python-Based Projects
 
 Python projects covering data preparation, exploratory data analysis, visualisation, statistical analysis, and machine learning.
 
